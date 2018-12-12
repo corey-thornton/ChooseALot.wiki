@@ -1,6 +1,7 @@
-# Initial Program Load
+# Program Running
+## Initial Load
 [[https://github.com/corey-thornton/ChooseALot/blob/master/wikiImages/InitialLoad.PNG]]
-
+## Test Lots
 [[https://github.com/corey-thornton/ChooseALot/blob/master/wikiImages/realisticTestLot1.PNG]]
 
 [[https://github.com/corey-thornton/ChooseALot/blob/master/wikiImages/realisticTestLot2.PNG]]
